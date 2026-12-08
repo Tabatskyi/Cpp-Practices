@@ -1,0 +1,4 @@
+add_library(unique_ptr_lib INTERFACE)
+
+target_include_directories(unique_ptr_lib INTERFACE include)
+target_compile_features(unique_ptr_lib INTERFACE cxx_std_23)
